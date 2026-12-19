@@ -9,7 +9,7 @@ My Advanced Java lab practicals, one folder per practical. Each folder has the c
 | No. | Practical | Status |
 |-----|-----------|--------|
 | 1.1 | [Write a Java program to implement the methods of the Thread class: getName(), getPriority(), isAlive(), join(), run(), sleep() and start()](practical-1.1-thread-class-methods/) | Done |
-| 1.2 | [Write a Java program to create multiple threads using the Runnable interface](practical-1.2-multiple-threads-runnable/) | Pending |
+| 1.2 | [Write a Java program to create multiple threads using the Runnable interface](practical-1.2-multiple-threads-runnable/) | Done |
 
 ### Unit 2: Networking
 
@@ -45,7 +45,7 @@ My Advanced Java lab practicals, one folder per practical. Each folder has the c
 | 5.1 | [Create a Java web application in an IDE (JSP)](practical-5.1-jsp-web-app-in-ide/) | Pending |
 | 5.2 | [Create a JSP page registerEmployee.jsp for employee registration. The page takes First Name, Middle Name, Last Name, Email ID, Mobile No., Street, City, Pin code, Hire Date, Manager, Qualification, Designation and Experience, and a Submit button shows all the inputs on the userProfile.html page](practical-5.2-jsp-employee-registration/) | Pending |
 
-**Done:** 1 of 16 pushed.
+**Done:** 2 of 16 pushed.
 
 ## Tools
 - JDK (Java Development Kit)
